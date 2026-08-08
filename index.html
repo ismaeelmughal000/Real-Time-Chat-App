@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talkify - Real-Time Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="chat-card">
+            <!-- Chat Header -->
+            <header class="chat-header">
+                <div class="status-dot"></div>
+                <div class="user-info">
+                    <h2>Talkify</h2>
+                    <p>Support Team - Online</p>
+                </div>
+                <div class="header-actions">
+                    <button id="clearChatBtn" class="icon-btn" title="Clear chat">&#128465;</button>
+                </div>
+            </header>
+
+            <!-- Chat Body -->
+            <main id="chatBox" class="chat-body">
+                <div class="welcome-bubble">
+                    <p>Hi there! &#128075;</p>
+                    <p>I'm the assistant here. Ask me about the weather, time, or just say hi. You can also type <strong>/help</strong> to see what I can do.</p>
+                </div>
+            </main>
+
+            <!-- Typing Indicator -->
+            <div id="typingIndicator" class="typing-indicator hidden">
+                <span></span><span></span><span></span>
+                <p>Talkify is typing...</p>
+            </div>
+
+            <!-- Chat Footer -->
+            <footer class="chat-footer">
+                <button id="emojiBtn" class="icon-btn" title="Emojis">&#128522;</button>
+                <input type="text" id="msgInput" placeholder="Type a message..." autocomplete="off" maxlength="300">
+                <button id="sendBtn" class="send-btn" title="Send">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M3 20.5L21 12L3 3.5V10l12 2l-12 2v6.5z" fill="currentColor"/>
+                    </svg>
+                </button>
+            </footer>
+        </div>
+    </div>
+
+    <div id="emojiPicker" class="emoji-picker hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
